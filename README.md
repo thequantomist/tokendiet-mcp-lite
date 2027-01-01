@@ -1,5 +1,7 @@
 # TokenDiet MCP Lite
 
+[![tokendiet-mcp-lite MCP server](https://glama.ai/mcp/servers/thequantomist/tokendiet-mcp-lite/badges/score.svg)](https://glama.ai/mcp/servers/thequantomist/tokendiet-mcp-lite)
+
 **Cut AI coding agent token usage 70–90% locally — zero dependencies, zero API keys, 100% read-only.**
 
 Stop pasting entire 1,000-line source files, noisy terminal logs, or huge JSON/CSV dumps into Claude, Cursor, Codex, or Windsurf. **TokenDiet MCP Lite** is a tiny pure-Python (stdlib-only) Model Context Protocol (`stdio`) server that returns compact structural outlines, single-symbol slices, and deduplicated log/file summaries so your coding agent reads only what it actually needs.
@@ -113,6 +115,17 @@ Need automatic setup across all your AI apps, LLM-powered compression, a privacy
 - **Get Pro ($9 one-time):** https://thequantomist.gumroad.com/l/tokendiet-studio-pro
 - **Watch the 40s Demo:** https://youtube.com/shorts/Y0g8jdVldFw
 - **More Tools by The Quantomist:** https://thequantomist.github.io/
+
+---
+
+## Try It on Glama
+
+**TokenDiet MCP Lite** is listed on [Glama MCP Directory](https://glama.ai/mcp/servers/thequantomist/tokendiet-mcp-lite), where you can:
+
+- browse the server's 4 read-only tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
+
+[![tokendiet-mcp-lite MCP server](https://glama.ai/mcp/servers/thequantomist/tokendiet-mcp-lite/badges/card.svg)](https://glama.ai/mcp/servers/thequantomist/tokendiet-mcp-lite)
 
 ---
 
